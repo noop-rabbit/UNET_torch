@@ -1,4 +1,11 @@
-data/
-saved_images/
-__pycache__/
+# Ignore heavy model checkpoints (Crucial!)
 *.pth.tar
+*.pth
+*.pt
+
+# Ignore generated output images
+saved_images/
+
+# Ignore python caches
+__pycache__/
+*.pyc
